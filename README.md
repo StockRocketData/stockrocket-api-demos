@@ -15,7 +15,7 @@ Each example supports:
 | --- | --- | --- |
 | Java | JDK 8+ and Maven 3.8+ | Jackson, Java-WebSocket |
 | Node.js | Node.js 22+ | None |
-| Python | Python 3.9+ | `websocket-client` |
+| Python | Python 3.9+ | `requests`, `websocket-client` |
 | Go | Go 1.22+ | Gorilla WebSocket |
 
 ## Configuration
