@@ -1,0 +1,14 @@
+{
+  "name": "stockrocket-node-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Node.js REST and WebSocket examples for StockRocket Data",
+  "scripts": {
+    "rest": "node stockrocket-demo.mjs rest",
+    "ws": "node stockrocket-demo.mjs ws"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
